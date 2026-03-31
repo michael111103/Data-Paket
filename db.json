@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Budi Santoso",
+      "email": "budi@email.com",
+      "password": "password123",
+      "phone": "081234567890",
+      "avatar": "BS"
+    },
+    {
+      "id": "2",
+      "name": "Siti Rahayu",
+      "email": "siti@email.com",
+      "password": "password123",
+      "phone": "082345678901",
+      "avatar": "SR"
+    }
+  ],
+  "packages": [
+    { "id": "1", "name": "Paket Hemat 1GB", "provider": "Telkomsel", "quota": 1, "price": 15000, "validity": 7, "description": "Paket internet hemat untuk penggunaan sehari-hari. Cocok untuk media sosial dan chat.", "category": "hemat", "speed": "4G", "popular": false },
+    { "id": "2", "name": "Paket Sehat 5GB", "provider": "Telkomsel", "quota": 5, "price": 50000, "validity": 30, "description": "Paket bulanan dengan kuota cukup untuk kerja dari rumah dan streaming ringan.", "category": "reguler", "speed": "4G", "popular": true },
+    { "id": "3", "name": "Paket Unlimited Basic", "provider": "Telkomsel", "quota": 999, "price": 100000, "validity": 30, "description": "Internet unlimited dengan FUP 3Mbps setelah pemakaian 10GB pertama.", "category": "unlimited", "speed": "4G LTE", "popular": true },
+    { "id": "4", "name": "Paket Mini 500MB", "provider": "Indosat", "quota": 0.5, "price": 8000, "validity": 3, "description": "Paket mini untuk kebutuhan darurat. Aktif 3 hari.", "category": "hemat", "speed": "4G", "popular": false },
+    { "id": "5", "name": "Paket Freedom 10GB", "provider": "Indosat", "quota": 10, "price": 75000, "validity": 30, "description": "Paket freedom untuk kebebasan berselancar. Bonus kuota malam 5GB.", "category": "reguler", "speed": "4G LTE", "popular": true },
+    { "id": "6", "name": "Paket Freedom Unlimited", "provider": "Indosat", "quota": 999, "price": 120000, "validity": 30, "description": "Internet unlimited tanpa batas dengan kecepatan hingga 50Mbps.", "category": "unlimited", "speed": "5G", "popular": false },
+    { "id": "7", "name": "Paket Smart 2GB", "provider": "XL", "quota": 2, "price": 25000, "validity": 14, "description": "Paket cerdas untuk pelajar dan mahasiswa. Bonus akses YouTube.", "category": "hemat", "speed": "4G", "popular": false },
+    { "id": "8", "name": "Paket XTRA 8GB", "provider": "XL", "quota": 8, "price": 65000, "validity": 30, "description": "Paket XTRA dengan kuota sosial media unlimited dan kuota utama 8GB.", "category": "reguler", "speed": "4G LTE", "popular": true },
+    { "id": "9", "name": "Paket XTRA Unlimited", "provider": "XL", "quota": 999, "price": 110000, "validity": 30, "description": "Internet unlimited XL dengan teknologi 4G LTE tercepat di kelasnya.", "category": "unlimited", "speed": "4G LTE", "popular": false },
+    { "id": "10", "name": "Paket Bima 3GB", "provider": "Tri", "quota": 3, "price": 30000, "validity": 30, "description": "Paket terjangkau dari Tri dengan bonus telepon 100 menit.", "category": "hemat", "speed": "4G", "popular": false },
+    { "id": "11", "name": "Paket Always On 15GB", "provider": "Tri", "quota": 15, "price": 80000, "validity": 30, "description": "Selalu terhubung dengan paket Always On. Kuota besar, harga bersaing.", "category": "reguler", "speed": "4G LTE", "popular": true },
+    { "id": "12", "name": "Paket AON Unlimited", "provider": "Tri", "quota": 999, "price": 95000, "validity": 30, "description": "Unlimited terjangkau dari Tri. Internetan sepuasnya tanpa khawatir kehabisan.", "category": "unlimited", "speed": "4G LTE", "popular": true },
+    { "id": "13", "name": "Paket Smartfren 4G 6GB", "provider": "Smartfren", "quota": 6, "price": 55000, "validity": 30, "description": "Paket 4G eksklusif Smartfren dengan jaringan 4G LTE Advanced.", "category": "reguler", "speed": "4G LTE+", "popular": false },
+    { "id": "14", "name": "Paket Unlimited Smartfren", "provider": "Smartfren", "quota": 999, "price": 88000, "validity": 30, "description": "Internet unlimited dengan jaringan 4G LTE Advanced Smartfren.", "category": "unlimited", "speed": "4G LTE+", "popular": false },
+    { "id": "15", "name": "Paket Combo 20GB", "provider": "Telkomsel", "quota": 20, "price": 130000, "validity": 30, "description": "Paket combo terlengkap: internet, telepon, dan SMS dalam satu paket.", "category": "reguler", "speed": "5G", "popular": true }
+  ],
+  "transactions": [
+    {
+      "id": "TRX001",
+      "userId": "1",
+      "packageId": "2",
+      "packageName": "Paket Sehat 5GB",
+      "provider": "Telkomsel",
+      "price": 50000,
+      "status": "success",
+      "phone": "081234567890",
+      "createdAt": "2025-03-01T10:30:00.000Z"
+    },
+    {
+      "id": "TRX002",
+      "userId": "1",
+      "packageId": "5",
+      "packageName": "Paket Freedom 10GB",
+      "provider": "Indosat",
+      "price": 75000,
+      "status": "success",
+      "phone": "081234567890",
+      "createdAt": "2025-02-15T14:20:00.000Z"
+    },
+    {
+      "id": "TRX003",
+      "userId": "1",
+      "packageId": "1",
+      "packageName": "Paket Hemat 1GB",
+      "provider": "Telkomsel",
+      "price": 15000,
+      "status": "failed",
+      "phone": "081234567890",
+      "createdAt": "2025-01-28T09:00:00.000Z"
+    }
+  ]
+}
